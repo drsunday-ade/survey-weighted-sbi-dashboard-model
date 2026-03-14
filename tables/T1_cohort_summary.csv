@@ -1,0 +1,11 @@
+item,value
+Analytic N (complete-case),29138
+Weighted prevalence of Short preceding birth interval (<24 months),0.302703942921325
+95% CI low,0.295856724891417
+95% CI high,0.309551160951233
+Block Wald p-value (test block),0.00000000000000251162405398873
+AUC (base model),0.616276882345797
+AUC (extended model),0.624729278047263
+ΔAUC,0.00845239570146628
+ΔAUC 95% CI,"[0.00697098130288864, 0.0114085089939296]"
+ΔAUC one-sided p (H1:>0),<0.005

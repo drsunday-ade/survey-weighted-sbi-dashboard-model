@@ -1,0 +1,51 @@
+var,code,label,label_made
+v106,0,no education,no.education
+v106,1,primary,primary
+v106,2,secondary,secondary
+v106,3,higher,higher
+v106,8,don't know,don.t.know
+v190,1,poorest,poorest
+v190,2,poorer,poorer
+v190,3,middle,middle
+v190,4,richer,richer
+v190,5,richest,richest
+v025,1,urban,urban
+v025,2,rural,rural
+v024,1,north west,north.west
+v024,2,north east,north.east
+v024,3,north central,north.central
+v024,4,south east,south.east
+v024,5,south south,south.south
+v024,6,south west,south.west
+v313,0,no method,no.method
+v313,1,folkloric method,folkloric.method
+v313,2,traditional method,traditional.method
+v313,3,modern method,modern.method
+v624,0,never had sex,never.had.sex
+v624,1,unmet need for spacing,unmet.need.for.spacing
+v624,2,unmet need for limiting,unmet.need.for.limiting
+v624,3,using for spacing,using.for.spacing
+v624,4,using for limiting,using.for.limiting
+v624,5,spacing failure,spacing.failure
+v624,6,limiting failure,limiting.failure
+v624,7,no unmet need,no.unmet.need
+v624,8,not married and no sex in last 30 days,not.married.and.no.sex.in.last.30.days
+v624,9,"infecund, menopausal",infecund..menopausal
+v602,1,have another,have.another
+v602,2,undecided,undecided
+v602,3,no more,no.more
+v602,4,sterilized (respondent or partner),sterilized..respondent.or.partner.
+v602,5,declared infecund,declared.infecund
+v602,6,never had sex,never.had.sex
+v605,1,wants within 2 years,wants.within.2.years
+v605,2,wants after 2+ years,wants.after.2..years
+v605,3,"wants, unsure timing",wants..unsure.timing
+v605,4,undecided,undecided
+v605,5,wants no more,wants.no.more
+v605,6,sterilized (respondent or partner),sterilized..respondent.or.partner.
+v605,7,declared infecund,declared.infecund
+v605,8,never had sex,never.had.sex
+v404,0,no,no
+v404,1,yes,yes
+v405,0,no,no
+v405,1,yes,yes

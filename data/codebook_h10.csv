@@ -1,0 +1,19 @@
+var,var_label
+SBI,SBI
+b11_num,b11_num
+v012,respondent's current age
+v106,highest educational level
+v190,wealth index combined
+v025,type of place of residence
+v024,zone (code are as per sample frame)
+v201,total children ever born
+v445,body mass index
+v313,current use by method type
+v624,unmet need
+v602,fertility preference
+v605,desire for more children
+v404,currently breastfeeding
+v405,currently amenorrheic
+v005,women's individual sample weight (6 decimals)
+v021,primary sampling unit
+v022,sample strata for sampling errors

@@ -1,0 +1,43 @@
+section,variable,level,group,value
+Continuous,Maternal age (years),"",Not short (≥24 months),36.9452362850045
+Continuous,Maternal age (years),"",Short interval (<24 months),36.5192945301108
+Continuous,Parity (children ever born),"",Not short (≥24 months),5.88556334732234
+Continuous,Parity (children ever born),"",Short interval (<24 months),6.62264163753541
+Continuous,"Maternal body mass index (BMI, kg/m²)","",Not short (≥24 months),2349.66243698602
+Continuous,"Maternal body mass index (BMI, kg/m²)","",Short interval (<24 months),2345.6052848082
+Continuous,Preceding birth interval (months),"",Not short (≥24 months),41.3356648077819
+Continuous,Preceding birth interval (months),"",Short interval (<24 months),17.9317688701379
+Categorical,Maternal education level,no education,Not short (≥24 months),48.750369308251
+Categorical,Maternal education level,no education,Short interval (<24 months),54.2690860570373
+Categorical,Maternal education level,primary,Not short (≥24 months),16.9860208863479
+Categorical,Maternal education level,primary,Short interval (<24 months),14.865801078109
+Categorical,Maternal education level,secondary,Not short (≥24 months),26.1862645037648
+Categorical,Maternal education level,secondary,Short interval (<24 months),23.8277495937813
+Categorical,Maternal education level,higher,Not short (≥24 months),8.07734530163636
+Categorical,Maternal education level,higher,Short interval (<24 months),7.03736327107244
+Categorical,Household wealth quintile,poorest,Not short (≥24 months),23.1051158038152
+Categorical,Household wealth quintile,poorest,Short interval (<24 months),25.7998698101009
+Categorical,Household wealth quintile,poorer,Not short (≥24 months),21.3608893852204
+Categorical,Household wealth quintile,poorer,Short interval (<24 months),22.2523097972444
+Categorical,Household wealth quintile,middle,Not short (≥24 months),21.2887586713308
+Categorical,Household wealth quintile,middle,Short interval (<24 months),21.6100242497693
+Categorical,Household wealth quintile,richer,Not short (≥24 months),19.462382728677
+Categorical,Household wealth quintile,richer,Short interval (<24 months),17.700703734132
+Categorical,Household wealth quintile,richest,Not short (≥24 months),14.7828534109566
+Categorical,Household wealth quintile,richest,Short interval (<24 months),12.6370924087535
+Categorical,Place of residence (urban/rural),urban,Not short (≥24 months),41.0760086936393
+Categorical,Place of residence (urban/rural),urban,Short interval (<24 months),38.3836112422596
+Categorical,Place of residence (urban/rural),rural,Not short (≥24 months),58.9239913063607
+Categorical,Place of residence (urban/rural),rural,Short interval (<24 months),61.6163887577404
+Categorical,Geopolitical zone,north west,Not short (≥24 months),36.4002301070946
+Categorical,Geopolitical zone,north west,Short interval (<24 months),40.239466736714
+Categorical,Geopolitical zone,north east,Not short (≥24 months),19.0546618566406
+Categorical,Geopolitical zone,north east,Short interval (<24 months),21.4751508902328
+Categorical,Geopolitical zone,north central,Not short (≥24 months),17.3019906604856
+Categorical,Geopolitical zone,north central,Short interval (<24 months),14.0201459636485
+Categorical,Geopolitical zone,south east,Not short (≥24 months),8.34072280421074
+Categorical,Geopolitical zone,south east,Short interval (<24 months),10.7795313469676
+Categorical,Geopolitical zone,south south,Not short (≥24 months),8.62124666659827
+Categorical,Geopolitical zone,south south,Short interval (<24 months),7.51736549314755
+Categorical,Geopolitical zone,south west,Not short (≥24 months),10.2811479049702
+Categorical,Geopolitical zone,south west,Short interval (<24 months),5.96833956928956
